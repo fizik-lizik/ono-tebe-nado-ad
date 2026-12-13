@@ -125,7 +125,6 @@ html {
   border: 1px solid white;
   background: transparent;
   color: white;
-  font-family: inherit;
   font-size: 22px;
   text-transform: uppercase;
   cursor: pointer;
@@ -223,7 +222,7 @@ html {
   grid-template-columns: 240px 1fr;
   align-items: start;
   column-gap: 72px;
-  margin: 100px 24px 120px;
+  margin: 100px 72px 120px;
 }
 
 .about__logo {
