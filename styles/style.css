@@ -222,7 +222,7 @@ html {
   grid-template-columns: 240px 1fr;
   align-items: start;
   column-gap: 72px;
-  margin: 230px 72px 120px;
+  margin: 250px 72px 200px;
 }
 
 .about__logo {
@@ -270,6 +270,7 @@ html {
   justify-content: space-between;
   align-items: flex-start;
   padding: 0 50px 50px;
+  margin-bottom: 50px;
 }
 
 .footer__contacts {
